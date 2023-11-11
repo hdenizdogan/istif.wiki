@@ -1,5 +1,5 @@
-# Mockup Link of Figma
-[Istif Figma](https://www.figma.com/file/x2AGu0UiIJOnm8zreWwYvl/SWE-599---Istif?type=design&mode=design&t=GzHRkcMC6ngtVxVw-0)
+
+# [Mockup Link of Figma](https://www.figma.com/file/x2AGu0UiIJOnm8zreWwYvl/SWE-599---Istif?type=design&mode=design&t=GzHRkcMC6ngtVxVw-0)
 
 
 # Glossary
