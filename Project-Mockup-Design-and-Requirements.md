@@ -28,7 +28,7 @@ Requirements | Release of Product | 1: Functional Req. | # of requirements.
 R.1.2.01 | The Istif social media platform shall be published as a web application. | General | Web
 -- | -- | -- | --
 R.1.2.02 | The platform shall be published in English only. | General | Language
-R.1.1.01 | The homepage shall have a sign-up feature where guestes can create an account to be a user of Istif. | General | Register
+R.1.1.01 | The homepage shall have a sign-up feature where guests can create an account to be a user of Istif. | General | Register
 R.1.1.02 | The homepage shall have a log-in feature where users can access the app. | General | Login
 R.1.1.03 | Users shall be able to sign up with their email or username and their password. | Login-Register-Logout | Register
 R.1.1.04 | The username shall be created during registration. | Login-Register-Logout | Username
@@ -54,20 +54,19 @@ R.1.1.14 | Only logged in users with can create an Istif. | Create Istif | User
 R.1.1.15 | When creating an Istif on the app, the title, the text field of the Istif shall be required from the user. | Create Istif | Required Fields
 R.1.1.16 | Istif content can be shared as either a public or private Istif and can be changed any time the user wishes. | Create Istif | Istif Format
 R.1.1.17 | Istif content can be shared in a rich text format that enables links, photo, font changes etc. | Create Istif | Istif Format
-R.1.1.18 | Users shall be able to assign labels to the stories they create. | Create Istif | Labels
-R.1.1.19 | In cases where there is more than one label, the app shall be suitable for entering more than one label. | Create Istif | Labels
-R.1.1.20 | All story posts shall be owned by a single user. | Istif Field | User
-R.1.1.21 | All story posts shall have a single title. | Istif Field | Title
-R.1.1.22 | All story posts shall have a text content and the related link that will be Istif'd. | Istif Field | Content
-R.1.1.23 | The user shall be able to unfollow the users they have followed | User Relations | Unfollow
-R.1.1.24 | The user shall be able to follow other users | User Relations | Follow
-R.1.1.25 | Users shall be able to like other users’ stories | User Relations | Like
-R.1.1.26 | Users shall be able to comment on the stories created and published on the app. | User Relations | Comment
-R.1.1.27 | Users shall be able to search for a specific keyword which may correspond to the label or text content of the publicly visible Istifs. | Istif Piece | Search
-R.1.1.28 | There shall be a delete feature where users can delete their specific Istif. | Istif Piece | Delete
-R.1.1.29 | Users shall be able to delete a story that only belongs to them. | Istif Piece | Delete
-R.1.1.30 | Only users that have logged in can comment on a story. | Istif Piece | Comment
-R.1.1.31 | Only users that have logged in can like a story. | Istif Piece | Like
-R.1.1.32 | The users shall only be able to delete comments that they have written. | Istif Piece | Comment
- 
+R.1.1.18
+R.1.1.19 | Users shall be able to assign labels to the stories they create. | Create Istif | Labels
+R.1.1.20 | In cases where there is more than one label, the app shall be suitable for entering more than one label. | Create Istif | Labels
+R.1.1.21 | All story posts shall be owned by a single user. | Istif Field | User
+R.1.1.22 | All story posts shall have a single title. | Istif Field | Title
+R.1.1.23 | All story posts shall have a text content and the related link that will be Istif'd. | Istif Field | Content
+R.1.1.24 | The user shall be able to unfollow the users they have followed | User Relations | Unfollow
+R.1.1.25 | The user shall be able to follow other users | User Relations | Follow
+R.1.1.26 | Users shall be able to like other users’ stories | User Relations | Like
+R.1.1.27 | Users shall be able to comment on the stories created and published on the app. | User Relations | Comment
+R.1.1.28 | Users shall be able to search for a specific keyword which may correspond to the label or text content of the publicly visible Istifs. | Istif Piece | Search
+R.1.1.29 | There shall be a delete feature where users can delete their specific Istif. | Istif Piece | Delete
+R.1.1.30 | Users shall be able to delete a story that only belongs to them. | Istif Piece | Delete
+R.1.1.31 | Only users that have logged in can comment on a story. | Istif Piece | Comment
+R.1.1.32 | Only users that have logged in can like a story. | Istif Piece | Like 
 
